@@ -2,7 +2,7 @@
 
 Seminario de Tesis III, 062110052, Jenny Reynoso. Única fuente de las reglas: `SKILL.md`, `AGENTS.md` y los subagentes remiten aquí. Si un dato cambia, se cambia solo en este archivo.
 
-Cuadernos en `instrumentos/sesion-01` … `sesion-11`. No hay sesión 8: la consolidación es la sesión 9. PDT vigente: `pdt/markdown/PDT-DIARIO-2026.md`.
+Cuadernos de la tesis en `instrumentos/sesion-01` … `sesion-11`. No hay sesión 8: la consolidación es la sesión 9. En Drive hay un Excel 12 de clase; es el caso de la municipalidad y no se copia a `instrumentos/`. PDT vigente: `pdt/markdown/PDT-DIARIO-2026.md`.
 
 ## Diseño y muestra
 
@@ -32,9 +32,9 @@ Los 108 casos de las sesiones 1 a 11 son simulación del seminario, no campo real
 ## Sesiones 10 a 12
 
 - Sesión 10: descriptivos por objetivo (caracterización, luego SUS, TAM, tiempo y clics en pretest y postest: n, media, mediana, DE, mínimo, máximo y niveles). No contrasta hipótesis ni dice «significativo».
-- Sesión 11: normalidad de la diferencia postest ? pretest. Con n = 105 (> 50) es Kolmogorov-Smirnov con Lilliefors, no Shapiro-Wilk. Levene no aplica. Si p de Lilliefors < .05, Wilcoxon; si no, t para muestras relacionadas. ? = .05, bilateral. Sin valor p de t ni de Wilcoxon. La ficha se firma antes de contrastar.
-- Sesión 12: solo hay PDF de clase (`clases/sesion-12-contrastacion/Sesion 12.pdf`), sin Excel en Drive. Contrasta con la prueba elegida en la 11. Reporta p, intervalo y tamaño del efecto. Dice «se rechaza H0» o «no se rechaza H0», nunca «se acepta H0».
-- Nunca U de Mann-Whitney, chi-cuadrado ni Fisher: eran de otra tesis, de muestras independientes.
+- Sesión 11: normalidad de la diferencia postest menos pretest. Con n = 105 (mayor que 50) es Kolmogorov-Smirnov con Lilliefors, no Shapiro-Wilk. Levene no aplica. Si p de Lilliefors es menor que .05, Wilcoxon; si no, t para muestras relacionadas. Alfa = .05, bilateral. Sin valor p de t ni de Wilcoxon. La ficha se firma antes de contrastar.
+- Sesión 12: la clase del 14/11/2026 está en `clases/sesion-12-contrastacion/Sesion 12.pdf`. El Excel de Drive (`Sesion 12.xlsx`) es el laboratorio de la municipalidad: 41 casos, GE y GC, tiempo en días, cuatro hipótesis del grupo experimental y una general con t independiente. No se rellena con esos datos. Para esta tesis el contraste ya está en el Capítulo IV: Wilcoxon para el SUS, t relacionada para tiempo, clics y satisfacción, alfa = .05 bilateral, con p, IC 95 % y tamaño del efecto. La decisión es «se rechaza H0» o «no se rechaza H0», nunca «se acepta H0». La hoja de t independiente y la U de Mann-Whitney de ese Excel no aplican.
+- Nunca U de Mann-Whitney, chi-cuadrado, Fisher ni t para muestras independientes: eran del ejemplo de clase, con grupo de comparación.
 
 ## Privacidad
 

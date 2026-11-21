@@ -1,9 +1,9 @@
 # Sesión 12 — Contrastación de hipótesis
 
-Clase de la Unidad III, semana 12. En Drive la carpeta se llama «Sesion 12 - Contrastacion de Hipotesis».
+Clase del 14/11/2026, Unidad III, semana 12. En Drive la carpeta se llama «Sesion 12 - Contrastacion de Hipotesis».
 
-- `Sesion 12.pdf`: clase. Cierra la unidad: con la base de la sesión 9, los descriptivos de la 10 y la prueba ya elegida en la 11, se contrastan las hipótesis y se redacta el Capítulo IV (Tarea Académica 3).
+- `Sesion 12.pdf`: clase nueva. Pide un Capítulo IV con descriptivos según los objetivos (4.1) e inferenciales según las hipótesis (4.2): H₀, H₁, α, prueba, estadístico, p, IC 95 %, tamaño del efecto y la decisión «se rechaza H₀» o «no se rechaza H₀».
 
-El ejemplo de la clase sigue siendo el de la municipalidad. Para esta tesis la prueba no se vuelve a elegir: sale de la sesión 11. La decisión es «se rechaza H₀» o «no se rechaza H₀», con α = .05 bilateral. Además del valor p se reportan el intervalo y el tamaño del efecto, y se distingue la significancia estadística de la relevancia práctica.
+En la carpeta Excels hay `Sesion 12.xlsx`. Es el laboratorio del caso de la municipalidad (41 casos, GE y GC, tiempo en días). Sus hojas son instrucciones, base, hipótesis, t relacionada, Wilcoxon, t independiente, ficha de contrastación, tabla APA y lista de cotejo. Esos números no son de esta tesis y no se copian al cuaderno.
 
-En Drive no había un Excel de la sesión 12.
+Para Tu Diario Huánuco no hay grupo de comparación. La prueba sale de la sesión 11: Wilcoxon para el SUS y t para muestras relacionadas en tiempo, clics y satisfacción. Levene, la t independiente y la U de Mann-Whitney de ese Excel no aplican.
