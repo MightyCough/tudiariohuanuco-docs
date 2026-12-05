@@ -1,4 +1,4 @@
-# Campo — pretest (O1)
+# Campo â€” pretest (O1)
 
 Aqu? ir?n el acta y las evidencias de la aplicaci?n real del pretest.
 

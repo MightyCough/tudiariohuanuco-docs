@@ -1,4 +1,4 @@
-# Sesi?n 2 — Aplicaci?n estandarizada del pretest
+# Sesi?n 2 â€” Aplicaci?n estandarizada del pretest
 
 - `Sesion 2.pdf`: clase.
 - `Sesion 2 - cuaderno campo.pdf`: cuaderno de campo de la sesi?n.
