@@ -1,0 +1,24 @@
+{
+  "profile": "udh_tesis",
+  "source": "proyecto_main.typ",
+  "sourceFiles": [],
+  "renumberTablesSequentially": true,
+  "outputs": {
+    "docx": "output/proyecto_apa7.docx",
+    "pdf": "output/proyecto_apa7.pdf",
+    "gdocs": {
+      "documentId": "",
+      "documentTitle": "Tesis de ejemplo",
+      "replaceFromHeading": "",
+      "auth": {
+        "mode": "oauth",
+        "tokenFile": "~/.apa7pub/gdocs_token.json"
+      },
+      "shareImagesPublicly": false,
+      "imageCache": {}
+    }
+  },
+  "overrides": {
+    "paragraphAlignment": "START"
+  }
+}
