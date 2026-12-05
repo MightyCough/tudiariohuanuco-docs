@@ -1,4 +1,4 @@
-# Sesi?n 2 — Cuaderno del pretest
+# Sesi?n 2 â€” Cuaderno del pretest
 
 `Sesion 2.xlsx` est? lleno con la simulaci?n del seminario. La hoja de trazabilidad tiene los mismos 108 c?digos que la base del pretest de la sesi?n 3, sin GU-TDH-001.
 

@@ -1,4 +1,4 @@
-# Sesi?n 6 — Cuaderno
+# Sesi?n 6 â€” Cuaderno
 
 `Sesion 6.xlsx` es la plantilla de Drive. No tiene filas `GU-TDH`.
 

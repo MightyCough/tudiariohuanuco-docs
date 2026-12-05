@@ -1,4 +1,4 @@
-# Sesi?n 3 — Base del pretest
+# Sesi?n 3 â€” Base del pretest
 
 `Sesion 3.xlsx` trae la base simulada: 108 filas, c?digos `GU-TDH-###`, sin GU-TDH-001.
 

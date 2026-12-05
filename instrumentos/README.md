@@ -1,6 +1,6 @@
 # Cuadernos Excel
 
-Sesiones 1 a 7 y 9 a 11. La consolidación es la sesión 9; no hay sesión 8. Las sesiones 10 y 11 ya traen los 105 pares de la tesis (datos simulados). Las reglas de llenado están en `.cursor/skills/tesis-cuadernos-excel/REGLAS.md`.
+Sesiones 1 a 7 y 9 a 13. La sesión 13 no trae Excel: su carpeta tiene la copia llena de los instrumentos en Word. La consolidación es la sesión 9; no hay sesión 8. Las sesiones 10, 11 y 12 ya traen los 105 pares de la tesis (datos simulados). Las reglas de llenado están en `.cursor/skills/tesis-cuadernos-excel/REGLAS.md`.
 
 Las sesiones 1, 2 y 3 traen datos simulados del seminario, no el trabajo de campo real. La base del pretest tiene 108 códigos `GU-TDH-###`. La población del PDT es 150. La muestra es 108.
 
