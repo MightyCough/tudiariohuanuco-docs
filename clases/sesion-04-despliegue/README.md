@@ -1,4 +1,4 @@
-# Sesi?n 4 — Despliegue e inicio de la soluci?n tecnol?gica
+# Sesi?n 4 â€” Despliegue e inicio de la soluci?n tecnol?gica
 
 - `Sesi?n 4.pdf`: clase. El nombre conserva la tilde de Drive.
 

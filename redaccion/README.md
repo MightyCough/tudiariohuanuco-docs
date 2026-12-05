@@ -1,6 +1,6 @@
 # Redacción
 
-El informe final está en `Informe-Final.docx`. Junta el proyecto de tesis con el Capítulo IV de resultados. El cronograma y el presupuesto del proyecto quedan después de ese capítulo, con el título Recursos del proyecto.
+El informe final está en `Informe-Final.docx`. Parte de una copia del PDT con el Capítulo IV y sigue la «Estructura del informe de tesis cuantitativa» de la UDH: páginas preliminares, Capítulos I a V, conclusiones, recomendaciones, referencias y anexos 9.1 a 9.5. El cronograma y el presupuesto se quedan solo en el PDT. Lo que falta está marcado con [PENDIENTE] y listado en `revision/informe-final-vs-esquema.md`.
 
 El Capítulo IV, según la rúbrica de la Tarea Académica 3, está también solo en `capitulos/Capitulo-IV-Resultados.docx`. El borrador en Markdown está en `capitulos/capitulo-4-resultados.md`.
 

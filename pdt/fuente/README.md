@@ -4,4 +4,4 @@
 
 El cuerpo del PDT nombra Next.js, FastAPI, Supabase con pgvector, Redis, Gemini en plan gratuito, WordPress por REST, Hostinger VPS KVM 1 y chat.tudiariohuanuco.pe. La palabra Dokploy no aparece en el PDT; s? est? en el cronograma del cuaderno de la sesi?n 1.
 
-En Drive tambi?n hay un Google Sheet, «CRONOGRAMA METODOLOGICO», con el t?tulo anterior («aplicaci?n web»). No se copi?, para no mezclarlo con este PDT.
+En Drive tambi?n hay un Google Sheet, Â«CRONOGRAMA METODOLOGICOÂ», con el t?tulo anterior (Â«aplicaci?n webÂ»). No se copi?, para no mezclarlo con este PDT.

@@ -1,41 +1,42 @@
-# Reglas — cuadernos Excel de Seminario de Tesis III
+# Reglas â€” cuadernos Excel de Seminario de Tesis III
 
-Seminario de Tesis III, 062110052, Jenny Reynoso. Única fuente de las reglas: `SKILL.md`, `AGENTS.md` y los subagentes remiten aquí. Si un dato cambia, se cambia solo en este archivo.
+Seminario de Tesis III, 062110052, Jenny Reynoso. Ãšnica fuente de las reglas: `SKILL.md`, `AGENTS.md` y los subagentes remiten aquÃ­. Si un dato cambia, se cambia solo en este archivo.
 
-Cuadernos de la tesis en `instrumentos/sesion-01` … `sesion-11`. No hay sesión 8: la consolidación es la sesión 9. En Drive hay un Excel 12 de clase; es el caso de la municipalidad y no se copia a `instrumentos/`. PDT vigente: `pdt/markdown/PDT-DIARIO-2026.md`.
+Cuadernos de la tesis en `instrumentos/sesion-01` a `sesion-12`. No hay sesiÃ³n 8: la consolidaciÃ³n es la sesiÃ³n 9. En Drive hay un Excel 12 de clase con el caso de la municipalidad; sus datos no se copian. El `Sesion 12.xlsx` del repo es ese laboratorio rearmado con los 105 pares por `analisis/armar_sesion12.py`. PDT vigente: `pdt/markdown/PDT-DIARIO-2026.md`.
 
-## Diseño y muestra
+## DiseÃ±o y muestra
 
-- Diseño GU: O1 — X — O2. No hay grupo de comparación. En las plantillas el grupo único se guarda como GE, porque así cuentan las fórmulas. Si la plantilla habla de GC, marcar No aplica.
-- Población N = 150. Muestra n = 108 (conveniencia, no probabilístico). 150 no es la muestra.
-- Códigos GU-TDH-002 a GU-TDH-125 (108 en total, con huecos). No usar GU-TDH-001 ni P01.
-- Retiros sin postest: GU-TDH-015, GU-TDH-033 y GU-TDH-053. El análisis apareado usa 105.
-- Instrumentos de pretest y postest idénticos (SUS 10, TAM 8, tiempos y clics). Solo cambian las tareas 1-2 frente a 3-4.
-- X dura 7 días y al menos 3 sesiones.
+- DiseÃ±o GU: O1 â€” X â€” O2. No hay grupo de comparaciÃ³n. En las plantillas el grupo Ãºnico se guarda como GE, porque asÃ­ cuentan las fÃ³rmulas. Si la plantilla habla de GC, marcar No aplica.
+- PoblaciÃ³n N = 150. Muestra n = 108 (conveniencia, no probabilÃ­stico). 150 no es la muestra.
+- CÃ³digos GU-TDH-002 a GU-TDH-125 (108 en total, con huecos). No usar GU-TDH-001 ni P01.
+- Retiros sin postest: GU-TDH-015, GU-TDH-033 y GU-TDH-053. El anÃ¡lisis apareado usa 105.
+- Instrumentos de pretest y postest idÃ©nticos (SUS 10, TAM 8, tiempos y clics). Solo cambian las tareas 1-2 frente a 3-4.
+- X dura 7 dÃ­as y al menos 3 sesiones.
 
 ## Calendario
 
-Pretest 12–17/10/2026, congelamiento el 18/10/2026 (tag v1.0.0-frozen-2026-10-18), intervención 19–25/10/2026, postest 26–31/10/2026, holgura 01–07/11/2026, cierre 08–12/11/2026. Capacitación el 17/10. Las autorizaciones del 10/07/2026 no se mueven.
+Pretest 12â€“17/10/2026, congelamiento el 18/10/2026 (tag v1.0.0-frozen-2026-10-18), intervenciÃ³n 19â€“25/10/2026, postest 26â€“31/10/2026, holgura 01â€“07/11/2026, cierre 08â€“12/11/2026. CapacitaciÃ³n el 17/10. Las autorizaciones del 10/07/2026 no se mueven.
 
 ## Llenado
 
-- Solo celdas amarillas (relleno FFFDE7). El dato escrito va en azul. Las fórmulas van en celdas blancas y no se pisan.
+- Solo celdas amarillas (relleno FFFDE7). El dato escrito va en azul. Las fÃ³rmulas van en celdas blancas y no se pisan.
 - No copiar el ejemplo de clase: municipalidad, GE/GC, GE-001, n = 41 o n = 25, 6 semanas. Borrar sus filas de ejemplo.
 - No inventar IP del VPS, otro tag Git ni firmas. La firma del asesor sigue pendiente.
 - Stack del PDT: Next.js PWA, FastAPI, Supabase+pgvector, Redis, Gemini free, WordPress REST, Hostinger VPS KVM 1, Dokploy, chat.tudiariohuanuco.pe.
-- No autocalificar rúbricas del docente.
+- No autocalificar rÃºbricas del docente.
 
 ## Datos simulados
 
-Los 108 casos de las sesiones 1 a 11 son simulación del seminario, no campo real. El SUS del postest de la sesión 7 es simulado; no presentarlo como O2 de campo. La sesión 9 es v1.0-simulada, no liberada para campo.
+Los 108 casos de las sesiones 1 a 11 son simulaciÃ³n del seminario, no campo real. El SUS del postest de la sesiÃ³n 7 es simulado; no presentarlo como O2 de campo. La sesiÃ³n 9 es v1.0-simulada, no liberada para campo.
 
 ## Sesiones 10 a 12
 
-- Sesión 10: descriptivos por objetivo (caracterización, luego SUS, TAM, tiempo y clics en pretest y postest: n, media, mediana, DE, mínimo, máximo y niveles). No contrasta hipótesis ni dice «significativo».
-- Sesión 11: normalidad de la diferencia postest menos pretest. Con n = 105 (mayor que 50) es Kolmogorov-Smirnov con Lilliefors, no Shapiro-Wilk. Levene no aplica. Si p de Lilliefors es menor que .05, Wilcoxon; si no, t para muestras relacionadas. Alfa = .05, bilateral. Sin valor p de t ni de Wilcoxon. La ficha se firma antes de contrastar.
-- Sesión 12: la clase del 14/11/2026 está en `clases/sesion-12-contrastacion/Sesion 12.pdf`. El Excel de Drive (`Sesion 12.xlsx`) es el laboratorio de la municipalidad: 41 casos, GE y GC, tiempo en días, cuatro hipótesis del grupo experimental y una general con t independiente. No se rellena con esos datos. Para esta tesis el contraste ya está en el Capítulo IV: Wilcoxon para el SUS, t relacionada para tiempo, clics y satisfacción, alfa = .05 bilateral, con p, IC 95 % y tamaño del efecto. La decisión es «se rechaza H0» o «no se rechaza H0», nunca «se acepta H0». La hoja de t independiente y la U de Mann-Whitney de ese Excel no aplican.
-- Nunca U de Mann-Whitney, chi-cuadrado, Fisher ni t para muestras independientes: eran del ejemplo de clase, con grupo de comparación.
+- SesiÃ³n 10: descriptivos por objetivo (caracterizaciÃ³n, luego SUS, TAM, tiempo y clics en pretest y postest: n, media, mediana, DE, mÃ­nimo, mÃ¡ximo y niveles). No contrasta hipÃ³tesis ni dice Â«significativoÂ».
+- SesiÃ³n 11: normalidad de la diferencia postest menos pretest. Con n = 105 (mayor que 50) es Kolmogorov-Smirnov con Lilliefors, no Shapiro-Wilk. Levene no aplica. Si p de Lilliefors es menor que .05, Wilcoxon; si no, t para muestras relacionadas. Alfa = .05, bilateral. Sin valor p de t ni de Wilcoxon. La ficha se firma antes de contrastar.
+- SesiÃ³n 12: la clase del 14/11/2026 estÃ¡ en `clases/sesion-12-contrastacion/Sesion 12.pdf`. El Excel de Drive (`Sesion 12.xlsx`) es el laboratorio de la municipalidad: 41 casos, GE y GC, tiempo en dÃ­as, cuatro hipÃ³tesis del grupo experimental y una general con t independiente. No se rellena con esos datos. Para esta tesis el contraste estÃ¡ en `instrumentos/sesion-12/Sesion 12.xlsx` y en el CapÃ­tulo IV, con las mismas cifras: Wilcoxon para el SUS, t relacionada para tiempo, clics y satisfacciÃ³n, alfa = .05 bilateral, con p, IC 95 % y tamaÃ±o del efecto. La decisiÃ³n es Â«se rechaza H0Â» o Â«no se rechaza H0Â», nunca Â«se acepta H0Â». La hoja de t independiente y la U de Mann-Whitney de ese Excel no aplican; en el del repo esa hoja es la hipÃ³tesis general por la regla del PDT Â§3.6.4 (se rechaza si se rechazan las tres H0 especÃ­ficas).
+- SesiÃ³n 13: discusiÃ³n (CapÃ­tulo V, `redaccion/capitulos/capitulo-5-discusion.md`). Solo antecedentes y teorÃ­as del CapÃ­tulo II del PDT. Verbos del diseÃ±o preexperimental: Â«se observÃ³Â», Â«se asociaÂ», Â«respaldaÂ»; nunca Â«demuestraÂ» ni Â«se aceptaÂ». La copia llena de los instrumentos estÃ¡ en `instrumentos/sesion-13/`; la rÃºbrica y la ficha de coevaluaciÃ³n quedan en blanco para el docente y el par.
+- Nunca U de Mann-Whitney, chi-cuadrado, Fisher ni t para muestras independientes: eran del ejemplo de clase, con grupo de comparaciÃ³n.
 
 ## Privacidad
 
-La hoja «2. Libro de códigos» no está en este repositorio. El original, con nombres, sigue en Drive. No subir nombres, DNI, celular ni claves.
+La hoja Â«2. Libro de cÃ³digosÂ» no estÃ¡ en este repositorio. El original, con nombres, sigue en Drive. No subir nombres, DNI, celular ni claves.

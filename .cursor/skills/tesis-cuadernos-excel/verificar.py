@@ -70,6 +70,11 @@ check("S11 3_Normalidad: SUS, TAM, tiempo y clics leen DIF_SUS, DIF_TAM, DIF_TIE
       f"celdas {desfase[:5]}")
 
 
+s12 = {r[0]: r[1:9] for r in openpyxl.load_workbook(I / "sesion-12/Sesion 12.xlsx")["1_Base_v1"].iter_rows(min_row=2, values_only=True) if r[0]}
+check("S12: la base son los mismos 105 pares de S11, número a número",
+      s12 == {r["CODIGO"]: tuple(r[v] for v in ["SUS_PRE", "SUS_POST", "TAM_PRE", "TAM_POST", "TIEMPO_PRE", "TIEMPO_POST", "CLICS_PRE", "CLICS_POST"]) for r in s11})
+
+
 def textos(archivo):
     wb = openpyxl.load_workbook(I / archivo)
     return [(ws.title, c.coordinate, c.value) for ws in wb for row in ws.iter_rows() for c in row

@@ -1,4 +1,4 @@
-# Sesi?n 5 — Implementaci?n sistem?tica de la soluci?n
+# Sesi?n 5 â€” Implementaci?n sistem?tica de la soluci?n
 
 - `Sesion 5.pdf`: clase.
 

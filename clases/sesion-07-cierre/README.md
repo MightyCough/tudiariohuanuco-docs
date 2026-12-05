@@ -1,6 +1,6 @@
-# Sesión 7 — Cierre de la intervención y postest
+# SesiÃ³n 7 â€” Cierre de la intervenciÃ³n y postest
 
 - `Sesion 7.pdf`: clase.
-- `Sesion 7 - Instrumento.pdf`: instrumento de la sesión.
+- `Sesion 7 - Instrumento.pdf`: instrumento de la sesiÃ³n.
 
-El Excel está en `instrumentos/sesion-07/Sesion 7.xlsx`. El postest usa los mismos instrumentos que el pretest; cambian las tareas 3 y 4.
+El Excel estÃ¡ en `instrumentos/sesion-07/Sesion 7.xlsx`. El postest usa los mismos instrumentos que el pretest; cambian las tareas 3 y 4.

@@ -1,4 +1,4 @@
-# Sesi?n 1 — Preparaci?n metodol?gica, t?cnica y ?tica
+# Sesi?n 1 â€” Preparaci?n metodol?gica, t?cnica y ?tica
 
 - `Sesion 1.pdf`: clase.
 - `Sesion 1 - GUIA.pdf`: gu?a del estudiante.

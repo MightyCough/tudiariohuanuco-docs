@@ -1,4 +1,4 @@
-# Sesi?n 4 — Cuaderno
+# Sesi?n 4 â€” Cuaderno
 
 `Sesion 4.xlsx` es la plantilla de Drive. No tiene filas `GU-TDH`. No dar por hecho un llenado anterior.
 

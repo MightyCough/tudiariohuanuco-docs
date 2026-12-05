@@ -1,4 +1,4 @@
-# Campo — intervenci?n (X)
+# Campo â€” intervenci?n (X)
 
 Aqu? ir? la bit?cora de la intervenci?n real: 7 d?as de uso y al menos 3 sesiones por participante.
 

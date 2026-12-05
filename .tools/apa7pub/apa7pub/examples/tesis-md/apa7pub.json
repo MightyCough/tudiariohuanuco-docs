@@ -1,0 +1,33 @@
+{
+  "profile": "udh_tesis",
+  "source": "capitulos/00_PRELIMINARES.md",
+  "sourceFiles": [
+    "capitulos/00_PRELIMINARES.md",
+    "capitulos/CAPITULO_I.md",
+    "capitulos/CAPITULO_II.md",
+    "capitulos/CAPITULO_III.md",
+    "capitulos/CAPITULO_IV.md",
+    "capitulos/CAPITULO_V.md",
+    "capitulos/REFERENCIAS.md",
+    "capitulos/ANEXOS.md"
+  ],
+  "renumberTablesSequentially": false,
+  "outputs": {
+    "docx": "output/tesis_apa7.docx",
+    "pdf": "output/tesis_apa7.pdf",
+    "gdocs": {
+      "documentId": "",
+      "documentTitle": "Tesis de ejemplo (MD)",
+      "replaceFromHeading": "",
+      "auth": {
+        "mode": "oauth",
+        "tokenFile": "~/.apa7pub/gdocs_token.json"
+      },
+      "shareImagesPublicly": false,
+      "imageCache": {}
+    }
+  },
+  "overrides": {
+    "paragraphAlignment": "START"
+  }
+}

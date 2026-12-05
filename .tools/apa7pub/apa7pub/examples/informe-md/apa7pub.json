@@ -1,0 +1,28 @@
+{
+  "profile": "udh_informe",
+  "source": "capitulos/01_introduccion.md",
+  "sourceFiles": [
+    "capitulos/01_introduccion.md",
+    "capitulos/02_metodologia.md"
+  ],
+  "renumberTablesSequentially": true,
+  "outputs": {
+    "docx": "output/informe_apa7.docx",
+    "pdf": "output/informe_apa7.pdf",
+    "gdocs": {
+      "documentId": "",
+      "documentTitle": "Informe de ejemplo",
+      "replaceFromHeading": "",
+      "auth": {
+        "mode": "oauth",
+        "tokenFile": "~/.apa7pub/gdocs_token.json"
+      },
+      "shareImagesPublicly": false,
+      "imageCache": {}
+    }
+  },
+  "overrides": {
+    "fontFamily": "Times New Roman",
+    "lineSpacing": 2.0
+  }
+}

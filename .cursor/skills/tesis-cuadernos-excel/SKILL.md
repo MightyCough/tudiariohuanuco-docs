@@ -2,8 +2,9 @@
 name: tesis-cuadernos-excel
 description: >-
   Reglas y procedimiento para llenar, corregir o revisar los cuadernos Excel del
-  Seminario de Tesis III (Tu Diario Huánuco): Sesion 1.xlsx a Sesion 11.xlsx.
-  El Excel 12 de Drive es el laboratorio de la municipalidad y no se copia.
+  Seminario de Tesis III (Tu Diario Huánuco): Sesion 1.xlsx a Sesion 12.xlsx.
+  El Sesion 12.xlsx del repo es el laboratorio de la docente llenado con los 105 pares
+  (lo arma analisis/armar_sesion12.py); el de Drive es el caso de la municipalidad.
   códigos GU-TDH, pretest, intervención, postest, muestra n = 108, pares 105,
   descriptivos, normalidad, elección de prueba o rúbricas de esos cuadernos.
 ---

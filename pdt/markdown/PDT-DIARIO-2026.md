@@ -354,7 +354,7 @@ El estudio tiene una alta relevancia social en la región de Huánuco, puesto qu
 
 **Limitación temporal:** La evaluación experimental se restringe a la fase de campo, prevista entre setiembre y diciembre de 2026, con 7 días de uso libre entre el pretest y el postest, lo que impide analizar efectos de retención a largo plazo o cambios estructurales en los ingresos publicitarios del medio. Estrategia de mitigación: Los resultados se interpretarán como efecto de corto plazo y se recomendará, como línea de investigación futura, un seguimiento con mediciones repetidas.
 
-**Limitación espacial:** El estudio se limita a los lectores del portal digital Tu Diario Huánuco en la provincia de Huánuco, restringiendo la generalización directa de los resultados a audiencias nacionales con hábitos de consumo distintos. Estrategia de mitigación: Se describirá el perfil de la muestra (edad, sexo y dispositivo) para que se pueda valorar a qué audiencias se extienden los resultados.
+**Limitación espacial:** El estudio se limita a los lectores del portal digital Tu Diario Huánuco en la provincia de Huánuco, restringiendo la generalización directa de los resultados a audiencias nacionales con hábitos de consumo distintos. Estrategia de mitigación: Se describirá el perfil de la muestra (edad, zona de residencia, frecuencia de lectura y tipo de red) para que se pueda valorar a qué audiencias se extienden los resultados.
 
 **Limitación metodológica:** Al emplear un diseño preexperimental sin grupo de control paralelo, no es posible aislar por completo la influencia de factores externos (como eventos coyunturales locales que incrementen de manera atípica el interés por las noticias) en la motivación del usuario durante el experimento. Estrategia de mitigación: Se estandarizarán de forma rigurosa las tareas de búsqueda durante el pretest y postest y se evitará programar las mediciones durante periodos de alta volatilidad social o política local.
 
@@ -871,11 +871,11 @@ Para decidir la aplicación de pruebas paramétricas o no paramétricas, se apli
 
 Para contrastar las hipótesis inferenciales de las tres dimensiones de la variable dependiente se seleccionará el estadístico de comparación para muestras relacionadas de manera condicional al resultado de la prueba de normalidad de Kolmogorov-Smirnov:
 
-- **Usabilidad percibida (Puntuación SUS):** Si se verifica distribución normal (**p\>0.05**), se aplicará la prueba paramétrica t de Student para muestras relacionadas; si la distribución es no normal (**p0.05**), se aplicará la prueba no paramétrica de Rangos con Signo de Wilcoxon. Se contrasta el puntaje SUS global (0 a 100) y se compara con el umbral de 68 puntos; los puntajes de los factores Usability y Learnability se reportan de forma descriptiva.
+- **Usabilidad percibida (Puntuación SUS):** Si se verifica distribución normal (**p\>0.05**), se aplicará la prueba paramétrica t de Student para muestras relacionadas; si la distribución es no normal (**p ≤ 0.05**), se aplicará la prueba no paramétrica de Rangos con Signo de Wilcoxon. Se contrasta el puntaje SUS global (0 a 100) y se compara con el umbral de 68 puntos; los puntajes de los factores Usability y Learnability se reportan de forma descriptiva.
 
-- **Tiempo de búsqueda (Segundos y Clics):** Si se verifica distribución normal (**p\>0.05**), se aplicará la prueba paramétrica t de Student para muestras relacionadas; si la distribución es no normal (**p0.05**), se aplicará la prueba no paramétrica de Rangos con Signo de Wilcoxon. El tiempo promedio de búsqueda es el indicador principal para decidir la hipótesis específica 2; el número de clics se reporta como indicador complementario.
+- **Tiempo de búsqueda (Segundos y Clics):** Si se verifica distribución normal (**p\>0.05**), se aplicará la prueba paramétrica t de Student para muestras relacionadas; si la distribución es no normal (**p ≤ 0.05**), se aplicará la prueba no paramétrica de Rangos con Signo de Wilcoxon. El tiempo promedio de búsqueda es el indicador principal para decidir la hipótesis específica 2; el número de clics se reporta como indicador complementario.
 
-- **Satisfacción (Puntaje Cuestionario):** Si se verifica distribución normal (**p\>0.05**), se aplicará la prueba paramétrica t de Student para muestras relacionadas; si la distribución es no normal (**p0.05**), se aplicará la prueba no paramétrica de Rangos con Signo de Wilcoxon. Se contrasta el puntaje total (8 a 40); los subpuntajes de los indicadores 3.1 y 3.2 se reportan de forma descriptiva.
+- **Satisfacción (Puntaje Cuestionario):** Si se verifica distribución normal (**p\>0.05**), se aplicará la prueba paramétrica t de Student para muestras relacionadas; si la distribución es no normal (**p ≤ 0.05**), se aplicará la prueba no paramétrica de Rangos con Signo de Wilcoxon. Se contrasta el puntaje total (8 a 40); los subpuntajes de los indicadores 3.1 y 3.2 se reportan de forma descriptiva.
 
 Esta lógica de selección se resume a continuación:
 
@@ -893,25 +893,25 @@ De acuerdo con las normativas metodológicas de la UDH, se ejecutará el formali
 
 1.  **Hipótesis General:**
 
-- H<sub>i</sub>: La aplicación multiplataforma de búsqueda semántica conversacional influye significativamente en la experiencia de lectores de Tu Diario Huánuco, 2026. (p0.05)
+- H<sub>i</sub>: La aplicación multiplataforma de búsqueda semántica conversacional influye significativamente en la experiencia de lectores de Tu Diario Huánuco, 2026. (p ≤ 0.05)
 
 - H<sub>0</sub>: La aplicación multiplataforma de búsqueda semántica conversacional no influye significativamente en la experiencia de lectores de Tu Diario Huánuco, 2026. (p\>0.05)
 
 2.  **Hipótesis Específica 1 (Dimensión Usabilidad):**
 
-- **H<sub>i1</sub>:** La aplicación multiplataforma de búsqueda semántica conversacional influye significativamente en la usabilidad percibida de lectores de Tu Diario Huánuco, 2026. (p0.05)
+- **H<sub>i1</sub>:** La aplicación multiplataforma de búsqueda semántica conversacional influye significativamente en la usabilidad percibida de lectores de Tu Diario Huánuco, 2026. (p ≤ 0.05)
 
 - **H<sub>01</sub>:** La aplicación multiplataforma de búsqueda semántica conversacional no influye significativamente en la usabilidad percibida de lectores de Tu Diario Huánuco, 2026. (p\>0.05)
 
 3.  **Hipótesis Específica 2 (Dimensión Tiempo de Búsqueda):**
 
-- **H<sub>i2</sub>:** La aplicación multiplataforma de búsqueda semántica conversacional influye significativamente en el tiempo de búsqueda de lectores de Tu Diario Huánuco, 2026. (p0.05)
+- **H<sub>i2</sub>:** La aplicación multiplataforma de búsqueda semántica conversacional influye significativamente en el tiempo de búsqueda de lectores de Tu Diario Huánuco, 2026. (p ≤ 0.05)
 
 - **H<sub>02</sub>:** La aplicación multiplataforma de búsqueda semántica conversacional no influye significativamente en el tiempo de búsqueda de lectores de Tu Diario Huánuco, 2026. (p\>0.05)
 
 4.  **Hipótesis Específica 3 (Dimensión Satisfacción):**
 
-- **H<sub>i3</sub>**: La aplicación multiplataforma de búsqueda semántica conversacional influye significativamente en la satisfacción de lectores de Tu Diario Huánuco, 2026. (p0.05)
+- **H<sub>i3</sub>**: La aplicación multiplataforma de búsqueda semántica conversacional influye significativamente en la satisfacción de lectores de Tu Diario Huánuco, 2026. (p ≤ 0.05)
 
 - **H<sub>03</sub>:** La aplicación multiplataforma de búsqueda semántica conversacional no influye significativamente en la satisfacción de lectores de Tu Diario Huánuco, 2026. (p\>0.05)
 
@@ -921,7 +921,7 @@ El nivel de significancia se fija en $`\alpha = 0.05`$ (5%), operando con una co
 
 **Paso 3: Selección de la Prueba Estadística**
 
-Se seleccionará la prueba estadística inferencial (t de Student para muestras relacionadas o Wilcoxon) para cada hipótesis específica de forma condicionada al resultado de la prueba de normalidad de Kolmogorov-Smirnov, según la lógica establecida en la sección 3.6.3. La hipótesis general se aceptará si se rechazan las tres hipótesis nulas específicas.
+Se seleccionará la prueba estadística inferencial (t de Student para muestras relacionadas o Wilcoxon) para cada hipótesis específica de forma condicionada al resultado de la prueba de normalidad de Kolmogorov-Smirnov, según la lógica establecida en la sección 3.6.3. La hipótesis nula general se rechazará si se rechazan las tres hipótesis nulas específicas.
 
 **Paso 4: Cálculo del Estadístico y p-valor**
 
@@ -929,7 +929,7 @@ Los datos recolectados se someterán al cálculo del estadístico y significanci
 
 **Paso 5: Decisión Estadística**
 
-- Si *p-valor 0.05*: Se rechaza la hipótesis nula (**H<sub>0</sub>**) y se acepta la hipótesis de investigación (**H<sub>i</sub>**), concluyendo estadísticamente que la aplicación multiplataforma de búsqueda semántica conversacional influye significativamente en la dimensión evaluada de la experiencia de lectores de Tu Diario Huánuco, 2026.
+- Si *p-valor ≤ 0.05*: se rechaza la hipótesis nula (**H<sub>0</sub>**), lo que indica que la aplicación multiplataforma de búsqueda semántica conversacional influye significativamente en la dimensión evaluada de la experiencia de lectores de Tu Diario Huánuco, 2026.
 
 - Si *p-valor \>0.05*: No se rechaza la hipótesis nula (**H<sub>0</sub>**), concluyendo estadísticamente que la aplicación multiplataforma de búsqueda semántica conversacional no influye significativamente en la dimensión evaluada de la experiencia de lectores de Tu Diario Huánuco, 2026.
 
